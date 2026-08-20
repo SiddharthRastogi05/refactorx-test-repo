@@ -1,5 +1,5 @@
 export function executeUserCode(userInput: string) {
-  const result = eval(userInput);
+  const result = JSON.parse(userInput);
 
   return result;
 }

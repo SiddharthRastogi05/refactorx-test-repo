@@ -6,4 +6,3 @@ export function executeUserCode(userInput: string) {
   } catch {
     return userInput.trim();
   }
-}
